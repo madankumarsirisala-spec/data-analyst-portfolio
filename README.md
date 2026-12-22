@@ -1,7 +1,8 @@
 # Madan Kumar Sale — Data Analyst Portfolio
 
 **Entry-Level Data Analyst** · **SQL** · **Python** · **Power BI** · **Excel**  
-Bengaluru, Karnataka (Open to Remote & UK-Aligned Shifts) · `madankumar.sirisala@gmail.com` · +91 6281427986
+Bengaluru, Karnataka (Open to Remote & UK-Aligned Shifts) · `madankumar.sirisala@gmail.com` · +91 6281427986  
+**Live Portfolio:** [madankumarsirisala-spec.github.io/data-analyst-portfolio](https://madankumarsirisala-spec.github.io/data-analyst-portfolio/)
 
 > Detail-oriented Mechanical Engineering graduate (`B.Tech, 2021 — KSRM College of Engineering`) applying SQL, Python, and Power BI to data reconciliation, exception flagging, root-cause analysis, KPI dashboarding, and automated reporting.
 
