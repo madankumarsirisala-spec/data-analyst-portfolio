@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root-Cause Analysis Report — Madan Kumar Sale</title>
+<style>
+  :root { --navy:#1B365D; --teal:#0D9488; --red:#DC2626; --bg:#F8FAFC; --card:#fff; --text:#1E293B; --muted:#64748B; --border:#E2E8F0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; padding:28px; }
+  .wrap { max-width:1100px; margin:0 auto; }
+  header { background:var(--navy); color:#fff; padding:28px 32px; border-radius:12px; margin-bottom:22px; }
+  header h1 { font-size:24px; margin-bottom:6px; letter-spacing:-0.02em; }
+  header p { color:#CBD5E1; font-size:14px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(195px,1fr)); gap:14px; margin-bottom:22px; }
+  .kpi { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:18px 20px; }
+  .kpi .label { font-size:12px; text-transform:uppercase; letter-spacing:0.05em; color:var(--muted); margin-bottom:6px; }
+  .kpi .val { font-size:25px; font-weight:700; color:var(--navy); }
+  .neg { color:var(--red); font-weight:600; }
+  .pos { color:var(--teal); font-weight:600; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:22px 24px; margin-bottom:20px; overflow-x:auto; }
+  h2 { font-size:17px; color:var(--navy); margin-bottom:12px; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--border); }
+  th { font-size:12px; text-transform:uppercase; color:var(--muted); background:#F1F5F9; }
+  .num { text-align:right; font-variant-numeric:tabular-nums; }
+  img { width:100%; height:auto; border-radius:8px; border:1px solid var(--border); margin-top:8px; }
+  .callout { background:#FEF2F2; border-left:4px solid var(--red); padding:14px 18px; border-radius:6px; margin-top:14px; font-size:14px; }
+  footer { text-align:center; color:var(--muted); font-size:12.5px; margin-top:18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Metric Drop Root-Cause Analysis: Q4 2025 Revenue Decline</h1>
+    <p>Structured Segmentation by Region, Category, Customer Type &amp; Fulfilment Metrics</p>
+  </header>
+  <section class="kpis">
+    <div class="kpi"><div class="label">Baseline Rev / Mo</div><div class="val">₹27.28L</div></div>
+    <div class="kpi"><div class="label">Oct–Dec Rev / Mo</div><div class="val neg">₹16.24L</div></div>
+    <div class="kpi"><div class="label">Headline Revenue Drop</div><div class="val neg">-40.5%</div></div>
+    <div class="kpi"><div class="label">Order Volume Change</div><div class="val neg">-16.6%</div></div>
+    <div class="kpi"><div class="label">AOV Change</div><div class="val neg">-26.2%</div></div>
+  </section>
+  <section class="card">
+    <h2>1. Monthly Revenue Trend</h2>
+    <img src="01_monthly_revenue_trend.png" alt="Monthly Revenue Trend">
+    <div class="callout"><strong>Key Finding:</strong> The decline is concentrated in <strong>West region (-77.4%)</strong> and <strong>Electronics (-57.2%)</strong>, strongly linked to a spike in West delivery delays (3.4d → 8.9d) and return/cancel rates (5.8% → 18.4%).</div>
+  </section>
+  <section class="card">
+    <h2>2. Regional Performance Breakdown</h2>
+    <table><thead><tr><th>Region</th><th class='num'>Baseline / Mo</th><th class='num'>Oct–Dec / Mo</th><th class='num'>% Change</th><th class='num'>Delivery Time</th><th class='num'>Return+Cancel</th></tr></thead><tbody><tr><td><strong>West</strong></td><td class='num'>₹814,953</td><td class='num'>₹183,932</td><td class='num neg'>-77.4%</td><td class='num'>3.4d → 8.9d</td><td class='num'>5.8% → 18.4%</td></tr><tr><td><strong>South</strong></td><td class='num'>₹744,147</td><td class='num'>₹520,523</td><td class='num neg'>-30.1%</td><td class='num'>3.5d → 3.4d</td><td class='num'>5.1% → 7.7%</td></tr><tr><td><strong>North</strong></td><td class='num'>₹689,600</td><td class='num'>₹505,190</td><td class='num neg'>-26.7%</td><td class='num'>3.5d → 3.5d</td><td class='num'>5.1% → 6.0%</td></tr><tr><td><strong>East</strong></td><td class='num'>₹479,469</td><td class='num'>₹414,017</td><td class='num neg'>-13.7%</td><td class='num'>3.5d → 3.6d</td><td class='num'>5.7% → 6.5%</td></tr></tbody></table>
+    <img src="02_region_category_impact.png" alt="Region and Category Impact">
+  </section>
+  <section class="card">
+    <h2>3. Operational Root-Cause Signals</h2>
+    <img src="03_operational_drivers.png" alt="Operational Drivers">
+  </section>
+  <section class="card">
+    <h2>4. Category Impact &amp; Interaction Matrix</h2>
+    <table><thead><tr><th>Category</th><th class='num'>Baseline / Mo</th><th class='num'>Oct–Dec / Mo</th><th class='num'>Rev %</th><th class='num'>Orders %</th><th class='num'>AOV %</th></tr></thead><tbody><tr><td><strong>Electronics</strong></td><td class='num'>₹1,728,547</td><td class='num'>₹739,203</td><td class='num neg'>-57.2%</td><td class='num'>-49.2%</td><td class='num'>-7.9%</td></tr><tr><td><strong>Home &amp; Kitchen</strong></td><td class='num'>₹495,095</td><td class='num'>₹424,391</td><td class='num neg'>-14.3%</td><td class='num'>-10.0%</td><td class='num'>-3.6%</td></tr><tr><td><strong>Apparel</strong></td><td class='num'>₹319,127</td><td class='num'>₹284,047</td><td class='num neg'>-11.0%</td><td class='num'>-6.8%</td><td class='num'>-3.1%</td></tr><tr><td><strong>Accessories</strong></td><td class='num'>₹134,958</td><td class='num'>₹121,568</td><td class='num neg'>-9.9%</td><td class='num'>-5.9%</td><td class='num'>-1.2%</td></tr><tr><td><strong>Stationery</strong></td><td class='num'>₹50,443</td><td class='num'>₹54,453</td><td class='num pos'>+7.9%</td><td class='num'>+7.1%</td><td class='num'>+5.2%</td></tr></tbody></table>
+    <img src="04_region_category_heatmap.png" alt="Region x Category Heatmap">
+  </section>
+  <footer>Generated with Python (Pandas, NumPy, Matplotlib) &middot; Project 02 — Madan Kumar Sale Data Analyst Portfolio</footer>
+</div>
+</body>
+</html>

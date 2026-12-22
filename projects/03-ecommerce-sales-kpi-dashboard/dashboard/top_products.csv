@@ -1,0 +1,11 @@
+product_id,product_name,category,units_sold,net_revenue,gross_profit,margin_pct
+P-006,Portable SSD 1TB,Electronics,238,1454476.2,557059.12,38.3
+P-012,Air Purifier Mini,Home & Kitchen,274,1420941.6,398987.36,28.08
+P-003,Smart Watch,Electronics,249,1182763.4,395920.91,33.47
+P-004,Mechanical Keyboard,Electronics,252,928156.95,245481.39,26.45
+P-002,Bluetooth Speaker,Electronics,277,868626.7,292505.48,33.67
+P-018,Running Shoes,Fashion,286,782585.05,212970.29,27.21
+P-007,Webcam HD,Electronics,292,774763.2,244996.36,31.62
+P-014,Ceramic Dinner Set,Home & Kitchen,271,774491.75,249814.07,32.26
+P-001,Wireless Earbuds,Electronics,270,637494.9,258674.1,40.58
+P-029,Electric Toothbrush,Beauty & Care,288,604175.25,203639.25,33.71

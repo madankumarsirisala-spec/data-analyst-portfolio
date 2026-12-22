@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reconciliation Summary Report — Madan Kumar Sale</title>
+<style>
+  :root { --navy:#1B365D; --teal:#0D9488; --red:#DC2626; --amber:#D97706; --blue:#2563EB; --bg:#F8FAFC; --card:#FFFFFF; --text:#1E293B; --muted:#64748B; --border:#E2E8F0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; padding:28px; }
+  .wrap { max-width:1120px; margin:0 auto; }
+  header { background:var(--navy); color:#fff; padding:28px 32px; border-radius:12px; margin-bottom:24px; }
+  header h1 { font-size:24px; letter-spacing:-0.02em; margin-bottom:6px; }
+  header p { color:#CBD5E1; font-size:14px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:14px; margin-bottom:24px; }
+  .kpi { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:18px 20px; }
+  .kpi .label { font-size:12px; text-transform:uppercase; letter-spacing:0.05em; color:var(--muted); margin-bottom:6px; }
+  .kpi .val { font-size:26px; font-weight:700; color:var(--navy); }
+  .kpi .val.good { color:var(--teal); }
+  .kpi .val.warn { color:var(--red); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:22px 24px; margin-bottom:20px; overflow-x:auto; }
+  h2 { font-size:17px; color:var(--navy); margin-bottom:14px; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--border); }
+  th { font-size:12px; text-transform:uppercase; letter-spacing:0.04em; color:var(--muted); background:#F1F5F9; }
+  .num { text-align:right; font-variant-numeric:tabular-nums; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:99px; font-size:11.5px; font-weight:600; }
+  .badge-high { background:#FEE2E2; color:#991B1B; }
+  .badge-med { background:#FEF3C7; color:#92400E; }
+  .badge-low { background:#DBEAFE; color:#1E40AF; }
+  .charts { display:grid; grid-template-columns:1fr; gap:18px; margin-bottom:20px; }
+  .charts img { width:100%; height:auto; border-radius:8px; border:1px solid var(--border); }
+  code { background:#F1F5F9; padding:2px 5px; border-radius:4px; font-size:12.5px; color:#0F172A; }
+  footer { text-align:center; color:var(--muted); font-size:12.5px; margin-top:20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Automated Data Reconciliation &amp; Exception Report</h1>
+    <p>ERP Orders vs. Payment Gateway Settlements &nbsp;|&nbsp; Generated: 2026-12-22 06:34 IST</p>
+  </header>
+  <section class="kpis">
+    <div class="kpi"><div class="label">Unique Orders</div><div class="val">1,215</div></div>
+    <div class="kpi"><div class="label">Clean Match Rate</div><div class="val good">85.7%</div></div>
+    <div class="kpi"><div class="label">Flagged Exceptions</div><div class="val warn">174</div></div>
+    <div class="kpi"><div class="label">High-Severity Flags</div><div class="val warn">100</div></div>
+    <div class="kpi"><div class="label">Net Variance</div><div class="val">₹-87,078</div></div>
+  </section>
+  <section class="card">
+    <h2>Summary by Exception Type</h2>
+    <table>
+      <thead><tr><th>Exception Type</th><th>Severity</th><th class="num">Count</th><th class="num">Abs Variance (INR)</th></tr></thead>
+      <tbody><tr><td><code>DUPLICATE_GATEWAY_RECORD</code></td><td><span class='badge badge-high'>High</span></td><td class='num'>18</td><td class='num'>₹0.00</td></tr><tr><td><code>MISSING_IN_GATEWAY</code></td><td><span class='badge badge-high'>High</span></td><td class='num'>18</td><td class='num'>₹167,785.75</td></tr><tr><td><code>DUPLICATE_ERP_RECORD</code></td><td><span class='badge badge-high'>High</span></td><td class='num'>16</td><td class='num'>₹0.00</td></tr><tr><td><code>ORPHAN_IN_GATEWAY</code></td><td><span class='badge badge-high'>High</span></td><td class='num'>15</td><td class='num'>₹73,286.56</td></tr><tr><td><code>AMOUNT_MISMATCH</code></td><td><span class='badge badge-high'>High</span></td><td class='num'>14</td><td class='num'>₹6,893.36</td></tr><tr><td><code>CURRENCY_MISMATCH</code></td><td><span class='badge badge-high'>High</span></td><td class='num'>14</td><td class='num'>₹0.00</td></tr><tr><td><code>STATUS_CONFLICT</code></td><td><span class='badge badge-high'>High</span></td><td class='num'>5</td><td class='num'>₹0.00</td></tr><tr><td><code>AMOUNT_MISMATCH</code></td><td><span class='badge badge-med'>Medium</span></td><td class='num'>26</td><td class='num'>₹3,105.91</td></tr><tr><td><code>MISSING_ERP_FIELD</code></td><td><span class='badge badge-med'>Medium</span></td><td class='num'>22</td><td class='num'>₹34,386.87</td></tr><tr><td><code>MISSING_GATEWAY_FIELD</code></td><td><span class='badge badge-med'>Medium</span></td><td class='num'>16</td><td class='num'>₹39,023.86</td></tr><tr><td><code>DATE_SEQUENCE_ANOMALY</code></td><td><span class='badge badge-low'>Low</span></td><td class='num'>10</td><td class='num'>₹0.00</td></tr></tbody>
+    </table>
+  </section>
+  <section class="charts">
+    <div class="card"><h2>Exceptions by Type &amp; Severity</h2><img src="exceptions_by_type.png" alt="Exceptions by Type"></div>
+    <div class="card"><h2>Overall Health &amp; Regional Distribution</h2><img src="reconciliation_overview.png" alt="Reconciliation Overview"></div>
+  </section>
+  <section class="card">
+    <h2>Sample Exception Review Queue (Top 15 of 174)</h2>
+    <table>
+      <thead><tr><th>Order ID</th><th>Exception</th><th>Severity</th><th class="num">ERP Amt</th><th class="num">Gateway Amt</th><th>Details</th></tr></thead>
+      <tbody><tr><td><code>ORD-202600015</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹7,333.25</td><td class='num'>₹6,808.00</td><td>Variance of -525.25 between ERP and gateway</td></tr><tr><td><code>ORD-202600018</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹6,770.19</td><td class='num'>₹6,197.88</td><td>Variance of -572.31 between ERP and gateway</td></tr><tr><td><code>ORD-202600021</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹1,562.00</td><td class='num'>₹943.89</td><td>Variance of -618.11 between ERP and gateway</td></tr><tr><td><code>ORD-202600024</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹8,674.57</td><td class='num'>₹8,199.87</td><td>Variance of -474.7 between ERP and gateway</td></tr><tr><td><code>ORD-202600027</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹1,721.57</td><td class='num'>₹1,153.27</td><td>Variance of -568.3 between ERP and gateway</td></tr><tr><td><code>ORD-202600030</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹12,723.98</td><td class='num'>₹12,092.58</td><td>Variance of -631.4 between ERP and gateway</td></tr><tr><td><code>ORD-202600033</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹9,715.48</td><td class='num'>₹9,084.25</td><td>Variance of -631.23 between ERP and gateway</td></tr><tr><td><code>ORD-202600036</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹2,046.40</td><td class='num'>₹1,744.87</td><td>Variance of -301.53 between ERP and gateway</td></tr><tr><td><code>ORD-202600039</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹1,386.64</td><td class='num'>₹808.12</td><td>Variance of -578.52 between ERP and gateway</td></tr><tr><td><code>ORD-202600042</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹4,336.85</td><td class='num'>₹3,983.60</td><td>Variance of -353.25 between ERP and gateway</td></tr><tr><td><code>ORD-202600045</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹13,722.47</td><td class='num'>₹13,414.60</td><td>Variance of -307.87 between ERP and gateway</td></tr><tr><td><code>ORD-202600047</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹5,354.55</td><td class='num'>₹5,648.01</td><td>Variance of 293.46 between ERP and gateway</td></tr><tr><td><code>ORD-202600051</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹14,031.48</td><td class='num'>₹13,417.94</td><td>Variance of -613.54 between ERP and gateway</td></tr><tr><td><code>ORD-202600054</code></td><td>AMOUNT_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹13,446.89</td><td class='num'>₹13,023.00</td><td>Variance of -423.89 between ERP and gateway</td></tr><tr><td><code>ORD-202600200</code></td><td>CURRENCY_MISMATCH</td><td><span class='badge badge-high'>High</span></td><td class='num'>₹11,261.03</td><td class='num'>₹11,261.03</td><td>ERP currency (INR) != Gateway currency (USD)</td></tr></tbody>
+    </table>
+  </section>
+  <footer>Generated automatically by Python + SQLite pipeline &middot; Project 01 — Madan Kumar Sale Data Analyst Portfolio</footer>
+</div>
+</body>
+</html>

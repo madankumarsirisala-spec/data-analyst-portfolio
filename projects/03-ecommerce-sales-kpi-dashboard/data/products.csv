@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_price,unit_cost
+P-001,Wireless Earbuds,Electronics,2499.00,1403.04
+P-002,Bluetooth Speaker,Electronics,3299.00,2079.86
+P-003,Smart Watch,Electronics,4999.00,3160.01
+P-004,Mechanical Keyboard,Electronics,3899.00,2709.03
+P-005,USB-C Hub,Electronics,1699.00,948.85
+P-006,Portable SSD 1TB,Electronics,6499.00,3770.66
+P-007,Webcam HD,Electronics,2799.00,1814.27
+P-008,Power Bank 20000mAh,Electronics,2199.00,1407.76
+P-009,Stainless Steel Flask,Home & Kitchen,899.00,612.23
+P-010,Electric Kettle,Home & Kitchen,1499.00,957.27
+P-011,French Press,Home & Kitchen,1299.00,872.27
+P-012,Air Purifier Mini,Home & Kitchen,5499.00,3729.76
+P-013,LED Desk Lamp,Home & Kitchen,1199.00,809.55
+P-014,Ceramic Dinner Set,Home & Kitchen,2999.00,1936.08
+P-015,Chef Knife Set,Home & Kitchen,1899.00,1107.47
+P-016,Non-Stick Kadai,Home & Kitchen,1649.00,1072.77
+P-017,Cotton Polo Shirt,Fashion,999.00,559.37
+P-018,Running Shoes,Fashion,2899.00,1991.66
+P-019,Denim Jacket,Fashion,2499.00,1551.72
+P-020,Leather Wallet,Fashion,1099.00,754.64
+P-021,Canvas Backpack,Fashion,1799.00,1193.33
+P-022,Sunglasses UV400,Fashion,1299.00,860.31
+P-023,Wool Scarf,Fashion,799.00,461.69
+P-024,Casual Chinos,Fashion,1599.00,935.85
+P-025,Vitamin C Serum,Beauty & Care,799.00,572.39
+P-026,Matte Sunscreen,Beauty & Care,549.00,388.30
+P-027,Beard Grooming Kit,Beauty & Care,1299.00,889.72
+P-028,Hair Dryer Ionic,Beauty & Care,1899.00,1367.16
+P-029,Electric Toothbrush,Beauty & Care,2199.00,1390.75
+P-030,Herbal Body Wash,Beauty & Care,449.00,248.63
+P-031,Moisturising Cream,Beauty & Care,699.00,420.29
+P-032,Lip Balm Pack,Beauty & Care,349.00,223.48
+P-033,Notebook Set A5,Books & Office,499.00,295.70
+P-034,Ergonomic Mouse Pad,Books & Office,649.00,403.90
+P-035,Data Analytics Handbook,Books & Office,899.00,627.29
+P-036,Laptop Stand Alu,Books & Office,1599.00,1066.08
+P-037,Fountain Pen Set,Books & Office,1199.00,772.08
+P-038,Desk Organiser,Books & Office,799.00,435.02
+P-039,Whiteboard Mini,Books & Office,999.00,667.29
+P-040,SQL Quick Reference,Books & Office,599.00,362.66

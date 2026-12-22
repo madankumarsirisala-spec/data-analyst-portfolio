@@ -1,0 +1,175 @@
+order_id,customer_id,region,sales_channel,payment_method,order_amount,settled_amount,amount_variance,exception_type,severity,details
+ORD-202600015,CUST-1071,South,Web,Credit Card,7333.25,6808.0,-525.25,AMOUNT_MISMATCH,High,Variance of -525.25 between ERP and gateway
+ORD-202600018,CUST-1223,West,Marketplace,Credit Card,6770.19,6197.88,-572.31,AMOUNT_MISMATCH,High,Variance of -572.31 between ERP and gateway
+ORD-202600021,CUST-1291,East,Web,Credit Card,1562.0,943.89,-618.11,AMOUNT_MISMATCH,High,Variance of -618.11 between ERP and gateway
+ORD-202600024,CUST-1174,North,Marketplace,Credit Card,8674.57,8199.87,-474.7,AMOUNT_MISMATCH,High,Variance of -474.7 between ERP and gateway
+ORD-202600027,CUST-1098,East,Mobile App,Net Banking,1721.57,1153.27,-568.3,AMOUNT_MISMATCH,High,Variance of -568.3 between ERP and gateway
+ORD-202600030,CUST-1237,South,Mobile App,UPI,12723.98,12092.58,-631.4,AMOUNT_MISMATCH,High,Variance of -631.4 between ERP and gateway
+ORD-202600033,CUST-1375,East,Web,Credit Card,9715.48,9084.25,-631.23,AMOUNT_MISMATCH,High,Variance of -631.23 between ERP and gateway
+ORD-202600036,CUST-1121,North,Marketplace,UPI,2046.4,1744.87,-301.53,AMOUNT_MISMATCH,High,Variance of -301.53 between ERP and gateway
+ORD-202600039,CUST-1289,North,Marketplace,Debit Card,1386.64,808.12,-578.52,AMOUNT_MISMATCH,High,Variance of -578.52 between ERP and gateway
+ORD-202600042,CUST-1080,North,Marketplace,Debit Card,4336.85,3983.6,-353.25,AMOUNT_MISMATCH,High,Variance of -353.25 between ERP and gateway
+ORD-202600045,CUST-1058,North,Marketplace,UPI,13722.47,13414.6,-307.87,AMOUNT_MISMATCH,High,Variance of -307.87 between ERP and gateway
+ORD-202600047,CUST-1342,East,Marketplace,Credit Card,5354.55,5648.01,293.46,AMOUNT_MISMATCH,High,Variance of 293.46 between ERP and gateway
+ORD-202600051,CUST-1143,West,Mobile App,Net Banking,14031.48,13417.94,-613.54,AMOUNT_MISMATCH,High,Variance of -613.54 between ERP and gateway
+ORD-202600054,CUST-1001,North,Mobile App,Net Banking,13446.89,13023.0,-423.89,AMOUNT_MISMATCH,High,Variance of -423.89 between ERP and gateway
+ORD-202600200,CUST-1093,North,Marketplace,Net Banking,11261.03,11261.03,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (USD)
+ORD-202600201,CUST-1187,East,Marketplace,Debit Card,10532.14,10532.14,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (GBP)
+ORD-202600202,CUST-1120,East,Web,Debit Card,3734.23,3734.23,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (USD)
+ORD-202600203,CUST-1237,East,Web,Credit Card,11360.46,11360.46,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (GBP)
+ORD-202600204,CUST-1447,East,Mobile App,UPI,1088.34,1088.34,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (USD)
+ORD-202600205,CUST-1146,West,Mobile App,Credit Card,11148.1,11148.1,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (GBP)
+ORD-202600206,CUST-1114,South,Mobile App,UPI,12867.51,12867.51,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (USD)
+ORD-202600207,CUST-1121,West,Web,UPI,14422.53,14422.53,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (GBP)
+ORD-202600208,CUST-1430,North,Web,UPI,9546.94,9546.94,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (USD)
+ORD-202600209,CUST-1357,East,Mobile App,UPI,11087.6,11087.6,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (GBP)
+ORD-202600210,CUST-1132,East,Web,Debit Card,12164.73,12164.73,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (USD)
+ORD-202600211,CUST-1063,East,Web,UPI,3723.92,3723.92,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (GBP)
+ORD-202600212,CUST-1324,North,Mobile App,Net Banking,8486.92,8486.92,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (USD)
+ORD-202600213,CUST-1124,South,Marketplace,Debit Card,6244.43,6244.43,0.0,CURRENCY_MISMATCH,High,ERP currency (INR) != Gateway currency (GBP)
+ORD-202600300,CUST-1212,North,Marketplace,Net Banking,4243.43,4243.43,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600301,CUST-1025,East,Marketplace,Debit Card,13673.45,13673.45,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600302,CUST-1210,North,Marketplace,Net Banking,4593.42,4593.42,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600303,CUST-1154,East,Web,Net Banking,2392.58,2392.58,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600304,CUST-1199,West,Marketplace,UPI,3958.19,3958.19,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600305,CUST-1048,North,Web,Debit Card,10602.87,10602.87,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600306,CUST-1448,North,Mobile App,Credit Card,3012.51,3012.51,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600307,CUST-1008,South,Marketplace,Net Banking,13610.81,13610.81,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600308,CUST-1204,West,Mobile App,Net Banking,8161.92,8161.92,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600309,CUST-1158,East,Mobile App,UPI,5438.97,5438.97,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600310,CUST-1390,West,Mobile App,Net Banking,13287.78,13287.78,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600311,CUST-1380,East,Mobile App,Credit Card,579.51,579.51,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600312,CUST-1118,North,Mobile App,Debit Card,8412.52,8412.52,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600313,CUST-1371,East,Web,Debit Card,10815.26,10815.26,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600314,CUST-1369,South,Marketplace,UPI,7259.68,7259.68,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600315,CUST-1392,North,Web,Credit Card,6185.35,6185.35,0.0,DUPLICATE_ERP_RECORD,High,Order ID appears 2 times in ERP extract
+ORD-202600400,CUST-1159,North,Web,Credit Card,6540.43,6540.43,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600401,CUST-1060,South,Mobile App,Credit Card,9014.0,9014.0,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600402,CUST-1363,North,Mobile App,Debit Card,10276.22,10276.22,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600403,CUST-1086,West,Marketplace,UPI,2146.07,2146.07,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600404,CUST-1414,South,Mobile App,UPI,4198.53,4198.53,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600405,CUST-1262,North,Mobile App,Credit Card,1134.46,1134.46,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600406,CUST-1294,North,Marketplace,UPI,10577.31,10577.31,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600407,CUST-1126,East,Web,Credit Card,7025.47,7025.47,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600408,CUST-1115,West,Mobile App,UPI,3862.92,3862.92,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600409,CUST-1062,South,Web,Credit Card,9877.56,9877.56,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600410,CUST-1206,West,Mobile App,Debit Card,12759.43,12759.43,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600411,CUST-1005,West,Marketplace,Credit Card,3189.5,3189.5,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600412,CUST-1303,North,Marketplace,Credit Card,14468.69,14468.69,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600413,CUST-1210,West,Marketplace,UPI,3646.92,3646.92,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600414,CUST-1389,West,Web,Credit Card,5674.29,5674.29,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600415,CUST-1215,North,Marketplace,Debit Card,13950.77,13950.77,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600416,CUST-1119,West,Mobile App,UPI,6194.75,6194.75,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600417,CUST-1259,East,Web,UPI,9366.6,9366.6,0.0,DUPLICATE_GATEWAY_RECORD,High,Order ID appears 2 times in gateway extract
+ORD-202600100,CUST-1153,West,Marketplace,,14358.94,,-14358.94,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600101,CUST-1391,West,Marketplace,,9201.04,,-9201.04,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600102,CUST-1089,South,Mobile App,,1412.17,,-1412.17,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600103,CUST-1150,West,Marketplace,,3625.39,,-3625.39,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600104,CUST-1136,North,Mobile App,,8695.52,,-8695.52,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600105,CUST-1332,North,Web,,13204.02,,-13204.02,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600106,CUST-1305,East,Web,,13384.87,,-13384.87,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600107,CUST-1359,East,Mobile App,,13688.87,,-13688.87,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600108,CUST-1222,South,Web,,8892.55,,-8892.55,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600109,CUST-1392,South,Web,,11973.11,,-11973.11,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600110,CUST-1143,East,Marketplace,,14456.78,,-14456.78,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600111,CUST-1179,South,Web,,5066.31,,-5066.31,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600112,CUST-1148,South,Mobile App,,13724.49,,-13724.49,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600113,CUST-1166,East,Marketplace,,14078.11,,-14078.11,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600114,CUST-1212,West,Marketplace,,3004.29,,-3004.29,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600115,CUST-1390,North,Mobile App,,3230.35,,-3230.35,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600116,CUST-1063,North,Marketplace,,14120.03,,-14120.03,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-202600117,CUST-1283,South,Mobile App,,1668.91,,-1668.91,MISSING_IN_GATEWAY,High,ERP order has no matching settlement record in payment gateway
+ORD-2026X0001,CUST-1550,,,Debit Card,,9149.09,9149.09,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0002,CUST-1562,,,UPI,,9679.32,9679.32,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0003,CUST-1589,,,Net Banking,,1148.6,1148.6,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0004,CUST-1536,,,Net Banking,,4376.05,4376.05,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0005,CUST-1523,,,Credit Card,,2139.71,2139.71,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0006,CUST-1564,,,UPI,,5023.67,5023.67,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0007,CUST-1527,,,Credit Card,,5773.52,5773.52,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0008,CUST-1523,,,Credit Card,,1047.59,1047.59,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0009,CUST-1552,,,Net Banking,,9641.39,9641.39,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0010,CUST-1513,,,Credit Card,,8990.55,8990.55,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0011,CUST-1548,,,UPI,,3225.36,3225.36,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0012,CUST-1503,,,Credit Card,,1096.7,1096.7,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0013,CUST-1597,,,UPI,,5011.79,5011.79,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0014,CUST-1596,,,UPI,,1066.89,1066.89,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-2026X0015,CUST-1505,,,UPI,,5916.33,5916.33,ORPHAN_IN_GATEWAY,High,Payment gateway settlement has no matching ERP order
+ORD-202600800,CUST-1259,West,Mobile App,Credit Card,12397.95,12397.95,0.0,STATUS_CONFLICT,High,ERP status (Cancelled) conflicts with gateway status (Settled)
+ORD-202600802,CUST-1338,North,Mobile App,Credit Card,5582.2,5582.2,0.0,STATUS_CONFLICT,High,ERP status (Cancelled) conflicts with gateway status (Settled)
+ORD-202600804,CUST-1429,East,Mobile App,Credit Card,11001.57,11001.57,0.0,STATUS_CONFLICT,High,ERP status (Cancelled) conflicts with gateway status (Settled)
+ORD-202600806,CUST-1086,West,Mobile App,Credit Card,5992.24,5992.24,0.0,STATUS_CONFLICT,High,ERP status (Cancelled) conflicts with gateway status (Settled)
+ORD-202600808,CUST-1348,South,Web,Debit Card,13958.94,13958.94,0.0,STATUS_CONFLICT,High,ERP status (Cancelled) conflicts with gateway status (Settled)
+ORD-202600016,CUST-1217,East,Marketplace,Net Banking,1248.92,1226.44,-22.48,AMOUNT_MISMATCH,Medium,Variance of -22.48 between ERP and gateway
+ORD-202600017,CUST-1284,South,Marketplace,Debit Card,9976.01,10031.69,55.68,AMOUNT_MISMATCH,Medium,Variance of 55.68 between ERP and gateway
+ORD-202600019,CUST-1153,North,Web,Debit Card,7533.43,7397.83,-135.6,AMOUNT_MISMATCH,Medium,Variance of -135.6 between ERP and gateway
+ORD-202600020,CUST-1307,South,Mobile App,Debit Card,7263.77,7355.01,91.24,AMOUNT_MISMATCH,Medium,Variance of 91.24 between ERP and gateway
+ORD-202600022,CUST-1085,East,Web,Credit Card,7816.58,7675.88,-140.7,AMOUNT_MISMATCH,Medium,Variance of -140.7 between ERP and gateway
+ORD-202600023,CUST-1205,East,Marketplace,Net Banking,9545.77,9632.56,86.79,AMOUNT_MISMATCH,Medium,Variance of 86.79 between ERP and gateway
+ORD-202600025,CUST-1031,South,Mobile App,UPI,1303.71,1280.24,-23.47,AMOUNT_MISMATCH,Medium,Variance of -23.47 between ERP and gateway
+ORD-202600026,CUST-1143,North,Marketplace,Net Banking,7218.62,7465.68,247.06,AMOUNT_MISMATCH,Medium,Variance of 247.06 between ERP and gateway
+ORD-202600028,CUST-1028,South,Web,Net Banking,9596.4,9423.66,-172.74,AMOUNT_MISMATCH,Medium,Variance of -172.74 between ERP and gateway
+ORD-202600029,CUST-1410,North,Marketplace,Net Banking,3868.49,3943.95,75.46,AMOUNT_MISMATCH,Medium,Variance of 75.46 between ERP and gateway
+ORD-202600031,CUST-1386,East,Mobile App,Credit Card,2703.3,2654.64,-48.66,AMOUNT_MISMATCH,Medium,Variance of -48.66 between ERP and gateway
+ORD-202600032,CUST-1085,East,Mobile App,Net Banking,380.5,597.06,216.56,AMOUNT_MISMATCH,Medium,Variance of 216.56 between ERP and gateway
+ORD-202600034,CUST-1297,West,Web,UPI,1212.55,1190.72,-21.83,AMOUNT_MISMATCH,Medium,Variance of -21.83 between ERP and gateway
+ORD-202600035,CUST-1258,South,Web,UPI,2577.67,2788.35,210.68,AMOUNT_MISMATCH,Medium,Variance of 210.68 between ERP and gateway
+ORD-202600037,CUST-1299,West,Web,Debit Card,7747.38,7607.93,-139.45,AMOUNT_MISMATCH,Medium,Variance of -139.45 between ERP and gateway
+ORD-202600038,CUST-1203,West,Mobile App,Debit Card,9854.42,10005.45,151.03,AMOUNT_MISMATCH,Medium,Variance of 151.03 between ERP and gateway
+ORD-202600040,CUST-1126,East,Marketplace,Debit Card,4382.57,4303.68,-78.89,AMOUNT_MISMATCH,Medium,Variance of -78.89 between ERP and gateway
+ORD-202600041,CUST-1342,South,Web,Debit Card,4586.21,4815.37,229.16,AMOUNT_MISMATCH,Medium,Variance of 229.16 between ERP and gateway
+ORD-202600043,CUST-1129,East,Mobile App,UPI,1656.02,1626.21,-29.81,AMOUNT_MISMATCH,Medium,Variance of -29.81 between ERP and gateway
+ORD-202600044,CUST-1395,West,Web,Net Banking,9365.15,9544.4,179.25,AMOUNT_MISMATCH,Medium,Variance of 179.25 between ERP and gateway
+ORD-202600046,CUST-1022,South,Mobile App,Credit Card,5509.82,5410.64,-99.18,AMOUNT_MISMATCH,Medium,Variance of -99.18 between ERP and gateway
+ORD-202600048,CUST-1416,South,Web,Debit Card,12822.04,12611.96,-210.08,AMOUNT_MISMATCH,Medium,Variance of -210.08 between ERP and gateway
+ORD-202600049,CUST-1404,South,Mobile App,Credit Card,1879.55,1845.72,-33.83,AMOUNT_MISMATCH,Medium,Variance of -33.83 between ERP and gateway
+ORD-202600050,CUST-1180,North,Web,UPI,11960.59,12095.17,134.58,AMOUNT_MISMATCH,Medium,Variance of 134.58 between ERP and gateway
+ORD-202600052,CUST-1060,West,Web,UPI,2876.73,2824.95,-51.78,AMOUNT_MISMATCH,Medium,Variance of -51.78 between ERP and gateway
+ORD-202600053,CUST-1177,South,Mobile App,Credit Card,6524.97,6744.89,219.92,AMOUNT_MISMATCH,Medium,Variance of 219.92 between ERP and gateway
+ORD-202600500,CUST-1388,South,Marketplace,Credit Card,3046.66,3046.66,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600501,CUST-1160,West,Web,UPI,1803.32,1803.32,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600502,CUST-1149,West,Mobile App,Credit Card,,10648.82,10648.82,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600503,CUST-1184,East,Web,Credit Card,2683.1,2683.1,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600504,CUST-1109,North,Web,Debit Card,8694.15,8694.15,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600505,CUST-1193,South,Marketplace,UPI,3969.42,3969.42,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600506,CUST-1335,South,Mobile App,Net Banking,,1032.53,1032.53,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600507,CUST-1281,North,Web,UPI,7062.71,7062.71,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600508,CUST-1339,West,Marketplace,Credit Card,9724.13,9724.13,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600509,CUST-1262,South,Web,Net Banking,2015.94,2015.94,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600510,CUST-1399,North,Mobile App,Net Banking,,12115.71,12115.71,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600511,CUST-1021,North,Marketplace,Net Banking,7373.42,7373.42,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600512,CUST-1002,South,Marketplace,Net Banking,9853.61,9853.61,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600513,CUST-1400,South,Mobile App,Credit Card,1411.93,1411.93,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600514,CUST-1136,North,Web,Debit Card,,1058.63,1058.63,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600515,CUST-1219,South,Web,Credit Card,1694.23,1694.23,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600516,CUST-1169,West,Marketplace,UPI,13007.57,13007.57,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600517,CUST-1094,East,Mobile App,Net Banking,6021.0,6021.0,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600518,CUST-1410,North,Web,Credit Card,,9531.18,9531.18,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600519,CUST-1433,East,Marketplace,Net Banking,1817.54,1817.54,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600520,CUST-1399,North,Mobile App,Net Banking,9000.72,9000.72,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600521,CUST-1226,West,Web,Credit Card,1246.21,1246.21,0.0,MISSING_ERP_FIELD,Medium,"Mandatory ERP field is null/blank (customer_id, order_date, order_amount, or order_status)"
+ORD-202600600,CUST-1190,East,Web,Net Banking,10221.65,,-10221.65,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600601,CUST-1302,East,Web,Debit Card,8502.11,8502.11,0.0,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600602,CUST-1440,East,Mobile App,,4358.22,4358.22,0.0,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600603,CUST-1296,South,Mobile App,Credit Card,2017.27,,-2017.27,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600604,CUST-1210,East,Marketplace,Debit Card,1858.15,1858.15,0.0,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600605,CUST-1290,East,Web,,9008.11,9008.11,0.0,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600606,CUST-1092,East,Mobile App,Debit Card,8261.18,,-8261.18,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600607,CUST-1397,North,Marketplace,UPI,5983.54,5983.54,0.0,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600608,CUST-1229,South,Web,,13781.82,13781.82,0.0,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600609,CUST-1083,South,Web,Credit Card,13998.67,,-13998.67,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600610,CUST-1046,West,Web,UPI,4072.75,4072.75,0.0,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600611,CUST-1206,West,Marketplace,,9634.88,9634.88,0.0,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600612,CUST-1225,West,Web,UPI,3204.16,,-3204.16,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600613,CUST-1315,West,Web,UPI,9887.44,9887.44,0.0,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600614,CUST-1142,East,Mobile App,,5346.76,5346.76,0.0,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600615,CUST-1378,South,Marketplace,Debit Card,1320.93,,-1320.93,MISSING_GATEWAY_FIELD,Medium,"Mandatory gateway field is null/blank (settled_amount, settlement_date, or payment_method)"
+ORD-202600700,CUST-1281,East,Marketplace,Net Banking,4065.2,4065.2,0.0,DATE_SEQUENCE_ANOMALY,Low,Settlement date (2026-08-19) is earlier than order date (2026-08-21)
+ORD-202600701,CUST-1247,East,Marketplace,Credit Card,3153.24,3153.24,0.0,DATE_SEQUENCE_ANOMALY,Low,Settlement date (2026-09-08) is earlier than order date (2026-09-10)
+ORD-202600702,CUST-1037,West,Marketplace,UPI,11341.32,11341.32,0.0,DATE_SEQUENCE_ANOMALY,Low,Settlement date (2026-07-31) is earlier than order date (2026-08-04)
+ORD-202600703,CUST-1188,West,Marketplace,UPI,3045.43,3045.43,0.0,DATE_SEQUENCE_ANOMALY,Low,Settlement date (2026-08-11) is earlier than order date (2026-08-14)
+ORD-202600704,CUST-1316,East,Web,Credit Card,9168.03,9168.03,0.0,DATE_SEQUENCE_ANOMALY,Low,Settlement date (2026-08-24) is earlier than order date (2026-08-26)
+ORD-202600705,CUST-1388,South,Web,Credit Card,1940.06,1940.06,0.0,DATE_SEQUENCE_ANOMALY,Low,Settlement date (2026-07-08) is earlier than order date (2026-07-11)
+ORD-202600706,CUST-1356,East,Web,Debit Card,4667.42,4667.42,0.0,DATE_SEQUENCE_ANOMALY,Low,Settlement date (2026-07-13) is earlier than order date (2026-07-15)
+ORD-202600707,CUST-1280,East,Marketplace,Credit Card,10967.53,10967.53,0.0,DATE_SEQUENCE_ANOMALY,Low,Settlement date (2026-09-01) is earlier than order date (2026-09-05)
+ORD-202600708,CUST-1299,West,Web,UPI,7804.21,7804.21,0.0,DATE_SEQUENCE_ANOMALY,Low,Settlement date (2026-09-18) is earlier than order date (2026-09-23)
+ORD-202600709,CUST-1139,South,Web,Net Banking,6929.2,6929.2,0.0,DATE_SEQUENCE_ANOMALY,Low,Settlement date (2026-07-04) is earlier than order date (2026-07-07)

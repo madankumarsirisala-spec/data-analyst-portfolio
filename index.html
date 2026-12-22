@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madan Kumar Sale — Data Analyst Portfolio</title>
+  <meta name="description" content="Entry-level Data Analyst portfolio featuring SQL, Python, and Power BI projects in data validation, root-cause analysis, and e-commerce KPI dashboarding.">
+  <style>
+    :root {
+      --navy: #142847;
+      --navy-mid: #1F3E6E;
+      --teal: #0F766E;
+      --bg: #F7F8FA;
+      --surface: #FFFFFF;
+      --ink: #17202A;
+      --muted: #526071;
+      --border: #E2E7EE;
+      --soft: #EEF2F6;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 64px;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--navy);
+      letter-spacing: -0.015em;
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      font-size: 14px;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: var(--navy); }
+
+    /* Hero */
+    header.hero {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 64px 0 56px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+    @media (max-width: 840px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      header.hero { padding: 44px 0 38px; }
+    }
+    h1 {
+      font-size: clamp(32px, 4.4vw, 44px);
+      line-height: 1.15;
+      color: var(--navy);
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
+    }
+    .subtitle {
+      font-size: 16.5px;
+      color: var(--muted);
+      margin-bottom: 24px;
+      max-width: 58ch;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 7px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover { background: var(--navy-mid); }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--navy);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { background: var(--soft); border-color: #CBD5E1; }
+
+    .hero-summary {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 24px;
+    }
+    .hero-summary h2 {
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .fact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 14px;
+    }
+    .fact-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .fact-item:last-child { padding-bottom: 0; border-bottom: none; }
+    .fact-item span { color: var(--muted); }
+    .fact-item strong { color: var(--navy); text-align: right; }
+
+    /* Sections */
+    section { padding: 52px 0; }
+    .section-head {
+      margin-bottom: 28px;
+    }
+    .section-head h2 {
+      font-size: 26px;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .section-head p {
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    /* Project Cards */
+    .project-list {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+    }
+    @media (max-width: 880px) {
+      .project-card { grid-template-columns: 1fr; }
+    }
+    .project-body {
+      padding: 28px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .project-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--teal);
+      margin-bottom: 6px;
+    }
+    .project-body h3 {
+      font-size: 21px;
+      color: var(--navy);
+      letter-spacing: -0.015em;
+      margin-bottom: 10px;
+    }
+    .project-body p {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .metrics-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding: 12px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+    .metric-val {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+    .metric-lbl {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .tech-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag {
+      background: var(--soft);
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 5px;
+    }
+    .project-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .project-media {
+      background: #FAFBFC;
+      border-left: 1px solid var(--border);
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    @media (max-width: 880px) {
+      .project-media { border-left: none; border-top: 1px solid var(--border); }
+    }
+    .project-media img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    .skill-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+    }
+    .skill-box h3 {
+      font-size: 14.5px;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .skill-box p {
+      font-size: 13.8px;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 36px 0;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .footer-inner a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .footer-inner a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">Madan Kumar Sale</a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>Madan Kumar Sale</h1>
+        <p class="subtitle">
+          Entry-Level Data Analyst specialising in <strong>SQL</strong>, <strong>Python</strong>, <strong>Power BI</strong>, and <strong>Excel</strong>. Focused on data reconciliation, exception flagging, root-cause investigation, and clear executive reporting.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#projects">Explore Projects</a>
+          <a class="btn btn-secondary" href="projects/03-ecommerce-sales-kpi-dashboard/dashboard/interactive_dashboard.html">Open Live KPI Dashboard</a>
+        </div>
+      </div>
+      <aside class="hero-summary" aria-label="Candidate profile summary">
+        <h2>Profile Snapshot</h2>
+        <div class="fact-list">
+          <div class="fact-item"><span>Location</span><strong>Bengaluru, India (Remote OK)</strong></div>
+          <div class="fact-item"><span>Education</span><strong>B.Tech, Mechanical Engg (2021)</strong></div>
+          <div class="fact-item"><span>Core Stack</span><strong>SQL · Python · Power BI · Excel</strong></div>
+          <div class="fact-item"><span>Availability</span><strong>UK-aligned &amp; Roster Shifts</strong></div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Data Analyst Projects</h2>
+          <p>Three end-to-end projects built from reproducible datasets, verified SQL queries, Python scripts, and interactive reporting outputs.</p>
+        </div>
+
+        <div class="project-list">
+          <!-- Project 1 -->
+          <article class="project-card" id="project-reconciliation">
+            <div class="project-body">
+              <div>
+                <div class="project-kicker">Project 01 &middot; SQL &amp; Python</div>
+                <h3>Data Validation &amp; Report Automation</h3>
+                <p>Reconciles ERP order records against payment gateway settlements using SQL CTEs, window functions, and joins to flag 10 exception categories — then generates automated Excel, HTML, and Markdown summary reports.</p>
+                <div class="metrics-strip">
+                  <div><div class="metric-val">1,215</div><div class="metric-lbl">Orders Evaluated</div></div>
+                  <div><div class="metric-val">85.7%</div><div class="metric-lbl">Clean Match Rate</div></div>
+                  <div><div class="metric-val">174</div><div class="metric-lbl">Exceptions Flagged</div></div>
+                </div>
+                <div class="tech-row">
+                  <span class="tag">SQL (CTEs &amp; Window Functions)</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">Pandas</span>
+                  <span class="tag">OpenPyXL</span>
+                </div>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-primary" href="projects/01-data-validation-report-automation/reports/reconciliation_report.html">View Report</a>
+                <a class="btn btn-secondary" href="projects/01-data-validation-report-automation/README.md">Project Docs</a>
+              </div>
+            </div>
+            <div class="project-media">
+              <img src="projects/01-data-validation-report-automation/reports/exceptions_by_type.png" alt="Bar chart of data quality exceptions grouped by type and severity">
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" id="project-root-cause">
+            <div class="project-body">
+              <div>
+                <div class="project-kicker">Project 02 &middot; Python</div>
+                <h3>Metric Drop Root-Cause Analysis</h3>
+                <p>Investigates a sharp Q4 2025 monthly revenue decline by decomposing volume vs. AOV and segmenting across region, category, customer type, and fulfilment metrics — isolating West-region delivery delays and Electronics stock contraction.</p>
+                <div class="metrics-strip">
+                  <div><div class="metric-val">-40.5%</div><div class="metric-lbl">Q4 Revenue Drop</div></div>
+                  <div><div class="metric-val">-77.4%</div><div class="metric-lbl">West Region Decline</div></div>
+                  <div><div class="metric-val">8.9 days</div><div class="metric-lbl">West Avg Delivery</div></div>
+                </div>
+                <div class="tech-row">
+                  <span class="tag">Python</span>
+                  <span class="tag">Pandas</span>
+                  <span class="tag">NumPy</span>
+                  <span class="tag">Matplotlib</span>
+                </div>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-primary" href="projects/02-metric-drop-root-cause-analysis/reports/root_cause_report.html">View Investigation</a>
+                <a class="btn btn-secondary" href="projects/02-metric-drop-root-cause-analysis/README.md">Project Docs</a>
+              </div>
+            </div>
+            <div class="project-media">
+              <img src="projects/02-metric-drop-root-cause-analysis/reports/01_monthly_revenue_trend.png" alt="Monthly realized net revenue bar chart showing Q4 2025 drop">
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" id="project-dashboard">
+            <div class="project-body">
+              <div>
+                <div class="project-kicker">Project 03 &middot; SQL &amp; Power BI</div>
+                <h3>E-commerce Sales KPI Dashboard</h3>
+                <p>Star-schema analytics project calculating order volume, net revenue, AOV, repeat-customer rate, and carrier delivery delays in SQL and DAX — featuring a complete Power BI Desktop build guide and a live interactive browser dashboard.</p>
+                <div class="metrics-strip">
+                  <div><div class="metric-val">₹1.84 Cr</div><div class="metric-lbl">Net Revenue</div></div>
+                  <div><div class="metric-val">₹2,589</div><div class="metric-lbl">Avg Order Value</div></div>
+                  <div><div class="metric-val">86.4%</div><div class="metric-lbl">Repeat Buyers</div></div>
+                </div>
+                <div class="tech-row">
+                  <span class="tag">SQL Views &amp; LAG</span>
+                  <span class="tag">Power BI &amp; DAX</span>
+                  <span class="tag">Star Schema</span>
+                  <span class="tag">Interactive UI</span>
+                </div>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-primary" href="projects/03-ecommerce-sales-kpi-dashboard/dashboard/interactive_dashboard.html">Launch Dashboard</a>
+                <a class="btn btn-secondary" href="projects/03-ecommerce-sales-kpi-dashboard/README.md">Project Docs</a>
+              </div>
+            </div>
+            <div class="project-media">
+              <img src="projects/03-ecommerce-sales-kpi-dashboard/dashboard/dashboard_overview.png" alt="E-commerce sales KPI dashboard preview with monthly revenue, AOV, category and region charts">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-head">
+          <h2>Technical Skills</h2>
+          <p>Core tools applied across all three portfolio projects.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>Data Querying (SQL)</h3>
+            <p>Joins, CTEs, Window Functions (<code>ROW_NUMBER</code>, <code>LAG</code>, <code>RANK</code>), Aggregations, Reporting Views, SQLite.</p>
+          </div>
+          <div class="skill-box">
+            <h3>Programming &amp; Analysis</h3>
+            <p>Python, Pandas, NumPy, Matplotlib, OpenPyXL, automated ETL &amp; recurring summary report workflows.</p>
+          </div>
+          <div class="skill-box">
+            <h3>Visualisation &amp; BI</h3>
+            <p>Power BI (Star Schema modeling, DAX measures, slicers, conditional formatting), Microsoft Excel.</p>
+          </div>
+          <div class="skill-box">
+            <h3>Data Quality &amp; Communication</h3>
+            <p>Data reconciliation, exception identification, root-cause investigation, structured documentation, executive summaries.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-inner">
+      <div><strong>Madan Kumar Sale</strong> &middot; Bengaluru, Karnataka (Open to Remote)</div>
+      <div>
+        <a href="mailto:madankumar.sirisala@gmail.com">madankumar.sirisala@gmail.com</a>
+        &nbsp;&middot;&nbsp;
+        <span>+91 6281427986</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

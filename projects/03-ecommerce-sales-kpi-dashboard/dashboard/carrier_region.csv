@@ -1,0 +1,17 @@
+carrier,region,total_shipments,delayed_shipments,delay_rate_pct,avg_late_days,worst_delay_rank
+Ecom Express,East,231,93,40.26,3.1,1
+Shadowfax,East,184,64,34.78,2.95,2
+Ecom Express,North,421,118,28.03,3.13,3
+Ecom Express,South,553,154,27.85,3.06,4
+Ecom Express,West,427,111,26.0,2.94,5
+Delhivery,East,312,81,25.96,3.12,6
+BlueDart,East,284,64,22.54,2.94,7
+Shadowfax,West,318,68,21.38,3.06,8
+Shadowfax,South,406,81,19.95,2.96,9
+Shadowfax,North,303,56,18.48,3.16,10
+Delhivery,North,622,87,13.99,3.05,11
+BlueDart,West,579,76,13.13,2.88,12
+Delhivery,West,697,91,13.06,2.71,13
+Delhivery,South,866,105,12.12,2.93,14
+BlueDart,South,736,85,11.55,2.81,15
+BlueDart,North,545,59,10.83,2.69,16

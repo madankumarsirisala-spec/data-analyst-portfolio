@@ -1,0 +1,98 @@
+// =============================================================================
+// Project 03: E-commerce Sales KPI Dashboard
+// DAX Measures Library for Power BI Desktop
+// Assumes Star Schema: Orders (Fact), Shipments (Fact/Detail),
+// Customers (Dim), Products (Dim), DateTable (Dim)
+// =============================================================================
+
+// 1. Order Volume
+Total Orders =
+DISTINCTCOUNT ( Orders[order_id] )
+
+Delivered Orders =
+CALCULATE (
+    DISTINCTCOUNT ( Orders[order_id] ),
+    Orders[order_status] = "Delivered"
+)
+
+// 2. Revenue & Profitability
+Gross Revenue =
+CALCULATE (
+    SUM ( Orders[gross_revenue] ),
+    Orders[order_status] = "Delivered"
+)
+
+Net Revenue =
+CALCULATE (
+    SUM ( Orders[net_revenue] ),
+    Orders[order_status] = "Delivered"
+)
+
+Gross Profit =
+CALCULATE (
+    SUM ( Orders[net_revenue] ) - SUM ( Orders[cogs] ),
+    Orders[order_status] = "Delivered"
+)
+
+Gross Margin % =
+DIVIDE ( [Gross Profit], [Net Revenue], 0 )
+
+// 3. Average Order Value (AOV)
+AOV =
+DIVIDE ( [Net Revenue], [Delivered Orders], 0 )
+
+// 4. Repeat-Customer Rate
+Active Customers =
+CALCULATE (
+    DISTINCTCOUNT ( Orders[customer_id] ),
+    Orders[order_status] = "Delivered"
+)
+
+Repeat Customers =
+COUNTROWS (
+    FILTER (
+        VALUES ( Orders[customer_id] ),
+        [Delivered Orders] >= 2
+    )
+)
+
+Repeat Customer Rate % =
+DIVIDE ( [Repeat Customers], [Active Customers], 0 )
+
+// 5. Delivery Delay Metrics
+Total Shipments =
+DISTINCTCOUNT ( Shipments[shipment_id] )
+
+Delayed Shipments =
+CALCULATE (
+    DISTINCTCOUNT ( Shipments[shipment_id] ),
+    Shipments[delivery_status] = "Delayed"
+)
+
+Delivery Delay Rate % =
+DIVIDE ( [Delayed Shipments], [Total Shipments], 0 )
+
+On-Time Delivery Rate % =
+1 - [Delivery Delay Rate %]
+
+Avg Delay Days (Late Orders) =
+CALCULATE (
+    AVERAGE ( Shipments[delay_days] ),
+    Shipments[delivery_status] = "Delayed"
+)
+
+// 6. Time Intelligence (Requires DateTable marked as Date Table)
+Net Revenue PM =
+CALCULATE ( [Net Revenue], DATEADD ( DateTable[Date], -1, MONTH ) )
+
+Revenue MoM % =
+DIVIDE ( [Net Revenue] - [Net Revenue PM], [Net Revenue PM], 0 )
+
+// 7. Conditional Formatting Helper (Exception Flag)
+Delay Exception Status =
+SWITCH (
+    TRUE (),
+    [Delivery Delay Rate %] >= 0.22, "Critical",
+    [Delivery Delay Rate %] >= 0.15, "Watch",
+    "Healthy"
+)

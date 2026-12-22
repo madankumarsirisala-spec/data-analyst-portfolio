@@ -1,0 +1,21 @@
+region,category,order_volume,net_revenue,aov,delay_rate_pct
+East,Electronics,220,985022.85,5000.12,30.48
+East,Home & Kitchen,202,529714.95,2926.6,31.75
+East,Fashion,205,467023.95,2370.68,25.37
+East,Beauty & Care,218,280390.7,1452.8,31.58
+East,Books & Office,205,240226.05,1271.04,30.3
+North,Electronics,378,1679262.4,5027.73,16.81
+North,Home & Kitchen,396,1119604.85,3034.16,16.32
+North,Fashion,405,879485.1,2357.87,16.15
+North,Beauty & Care,394,521229.5,1397.4,18.44
+North,Books & Office,389,461585.95,1268.09,16.89
+South,Electronics,515,2322692.6,4931.41,16.7
+South,Home & Kitchen,541,1448535.5,2938.21,16.96
+South,Fashion,546,1127478.9,2264.01,16.03
+South,Beauty & Care,536,758903.3,1581.05,16.76
+South,Books & Office,532,636180.15,1314.42,16.54
+West,Electronics,408,1802897.0,4833.5,16.41
+West,Home & Kitchen,473,1318841.75,3024.87,15.8
+West,Fashion,400,836332.7,2242.18,16.33
+West,Beauty & Care,428,543143.0,1389.11,18.36
+West,Books & Office,369,441710.8,1306.84,19.05

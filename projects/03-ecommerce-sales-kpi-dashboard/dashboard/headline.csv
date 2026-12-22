@@ -1,0 +1,2 @@
+total_orders,delivered_orders,net_revenue_inr,gross_revenue_inr,aov_inr,gross_margin_pct,repeat_customer_rate_pct,delivery_delay_rate_pct,avg_delay_days_when_late
+7760,7107,18400262.0,19413406.0,2589.03,32.53,86.39,18.61,2.98
